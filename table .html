@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> table-div  task </title>
+        <style>
+            body{
+                margin:0;
+                font-family:arial,sans-serif;
+            }
+            /*top black section*/
+            .header{
+                background-color: black;
+                color:white;
+                padding:20px;
+            }
+            
+            /*container for 3 columns*/
+            .container{
+                display: flex;
+                flex-direction: column;
+                width: 100%;
+                flex-wrap: nowrap;
+            }
+                /*container for right column*/
+                 .container{
+                    display:flex;
+
+                }
+            
+        
+            .column{
+                flex:1;
+                padding:20px;
+            }
+            .left{background-color: pink;}
+            .center{background-color:rgb(76, 76, 176);}
+            .right{background-color: rgb(8, 189, 189);}
+
+        </style>
+    </head>
+    <body>
+        <!--top black header section -->
+        <div class="header">
+            <h1>introduction</h1>
+            <p>these are just words to fill div element,so that its layout becomes real and not absract anymore.</p>
+        </div>
+
+        <!--3 colored columns -->
+       
+        <div class=""container>
+            <div class ="column left">
+            <h2>left column</h2>
+            <p>these are some words to fill div element,so that its alyout become real and not abstract anymore.</p>
+       </div>
+       <div class="column ceter">
+        
+        <h2 > center columnn</h2>
+        <p>these are some wods to fill div elemnt,so that ther become real and not abstract anymore.</p>
+       </div>
+       <div class="column right">
+        
+        <h2>right column </h2>
+        <p>these are some words to fill div elemnt,so that they become real and not absract anymore.</p>
+       </div>
+        </div>
+
+    </body>
+</html>
